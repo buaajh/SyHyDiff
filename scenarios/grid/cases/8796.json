@@ -1,0 +1,74 @@
+{
+  "network": "grid",
+  "seed": 8796,
+  "mission_seed": 8796,
+  "seconds": 3600,
+  "clock_start": 0,
+  "profile": "grid16",
+  "netfile": "grid4x4.net.xml",
+  "sumocfg": "grid4x4.sumocfg",
+  "native_inputs": {
+    "e1.add.xml": "91485b00eb21993f6ce6af20ff3982ccb0ff9e37a79397306b3702df2cde89d2",
+    "e2.add.xml": "45235c5fc64196277d4d81f3abf08f6055813064b1080bef9ef80194df11ca31",
+    "grid4x4.net.xml": "07db8ef4fe16f24a9e09f2e1cb07124df89bb4693439da1ebbd0ef753834ac86",
+    "grid4x4.sumocfg": "4f6a347095f0d31f018efb00d602e57b3a8d79fa538f6107a0c6844801bfe340",
+    "grid4x4_1.rou.xml": "b47dce1c3b778699171171ea9459c8d8717e73101713f5f52c3eddcc9973d798"
+  },
+  "mission_demand_sha256": "0270e867c440f1460c9d4ae22a4c0d5d372d70991399757576b27757479a355d",
+  "missions": [
+    {
+      "id": "emv1",
+      "release": 441,
+      "grade": "L",
+      "roundtrip": false,
+      "home": "D2C2",
+      "home_lane": 0,
+      "home_pos": 136.4,
+      "scene": "B3B2",
+      "scene_lane": 0,
+      "scene_pos": 136.4
+    },
+    {
+      "id": "emv0",
+      "release": 462,
+      "grade": "H",
+      "roundtrip": true,
+      "home": "B1B2",
+      "home_lane": 0,
+      "home_pos": 136.4,
+      "scene": "A3A2",
+      "scene_lane": 0,
+      "scene_pos": 136.4
+    },
+    {
+      "id": "emv2",
+      "release": 2192,
+      "grade": "H",
+      "roundtrip": false,
+      "home": "D2C2",
+      "home_lane": 0,
+      "home_pos": 136.4,
+      "scene": "B0B1",
+      "scene_lane": 0,
+      "scene_pos": 136.4
+    },
+    {
+      "id": "emv3",
+      "release": 2194,
+      "grade": "L",
+      "roundtrip": true,
+      "home": "D2C2",
+      "home_lane": 0,
+      "home_pos": 136.4,
+      "scene": "A0A1",
+      "scene_lane": 0,
+      "scene_pos": 136.4
+    }
+  ],
+  "free_flow_s": {
+    "emv1": 79.31875700585377,
+    "emv0": 175.42498712998713,
+    "emv2": 103.35419033088388,
+    "emv3": 271.9067075600947
+  }
+}

@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+.pytest_cache/
+runs/
+.DS_Store
+.scenarios-tmp/
+*.log
+scenarios/**/*output.xml
+scenarios/**/tripinfo.xml
+scenarios/**/statistics.xml

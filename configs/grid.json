@@ -1,0 +1,190 @@
+{
+  "signals": [
+    {
+      "id": "A0",
+      "node": "A0",
+      "xy": [
+        300.0,
+        300.0
+      ]
+    },
+    {
+      "id": "A1",
+      "node": "A1",
+      "xy": [
+        300.0,
+        600.0
+      ]
+    },
+    {
+      "id": "A2",
+      "node": "A2",
+      "xy": [
+        300.0,
+        900.0
+      ]
+    },
+    {
+      "id": "A3",
+      "node": "A3",
+      "xy": [
+        300.0,
+        1200.0
+      ]
+    },
+    {
+      "id": "B0",
+      "node": "B0",
+      "xy": [
+        600.0,
+        300.0
+      ]
+    },
+    {
+      "id": "B1",
+      "node": "B1",
+      "xy": [
+        600.0,
+        600.0
+      ]
+    },
+    {
+      "id": "B2",
+      "node": "B2",
+      "xy": [
+        600.0,
+        900.0
+      ]
+    },
+    {
+      "id": "B3",
+      "node": "B3",
+      "xy": [
+        600.0,
+        1200.0
+      ]
+    },
+    {
+      "id": "C0",
+      "node": "C0",
+      "xy": [
+        900.0,
+        300.0
+      ]
+    },
+    {
+      "id": "C1",
+      "node": "C1",
+      "xy": [
+        900.0,
+        600.0
+      ]
+    },
+    {
+      "id": "C2",
+      "node": "C2",
+      "xy": [
+        900.0,
+        900.0
+      ]
+    },
+    {
+      "id": "C3",
+      "node": "C3",
+      "xy": [
+        900.0,
+        1200.0
+      ]
+    },
+    {
+      "id": "D0",
+      "node": "D0",
+      "xy": [
+        1200.0,
+        300.0
+      ]
+    },
+    {
+      "id": "D1",
+      "node": "D1",
+      "xy": [
+        1200.0,
+        600.0
+      ]
+    },
+    {
+      "id": "D2",
+      "node": "D2",
+      "xy": [
+        1200.0,
+        900.0
+      ]
+    },
+    {
+      "id": "D3",
+      "node": "D3",
+      "xy": [
+        1200.0,
+        1200.0
+      ]
+    }
+  ],
+  "bases": [
+    {
+      "id": "G1",
+      "region": "西侧片区",
+      "edge": "B1B2",
+      "lane": "B1B2_0",
+      "lane_index": 0,
+      "lane_position_m": 136.4,
+      "lane_length_m": 272.8,
+      "road_type": "",
+      "road_name": "",
+      "xy": [
+        608.0,
+        750.0
+      ],
+      "shape_direction": "from_node_to_to_node",
+      "from_node": "B1",
+      "to_node": "B2",
+      "neighbouring_reverse_edge": "B2B1",
+      "nearest_signal_id": "B1",
+      "nearest_signal_distance_m": 150.21,
+      "end_clearance_m": 136.4,
+      "parking_start_pos_m": 124.4,
+      "parking_end_pos_m": 136.4,
+      "demand_road_length_share": 0.41667,
+      "assigned_demand_edges": 20,
+      "weighted_mean_outbound_s": 61.96,
+      "weighted_p90_outbound_s": 99.33
+    },
+    {
+      "id": "G2",
+      "region": "东侧片区",
+      "edge": "D2C2",
+      "lane": "D2C2_0",
+      "lane_index": 0,
+      "lane_position_m": 136.4,
+      "lane_length_m": 272.8,
+      "road_type": "",
+      "road_name": "",
+      "xy": [
+        1050.0,
+        908.0
+      ],
+      "shape_direction": "from_node_to_to_node",
+      "from_node": "D2",
+      "to_node": "C2",
+      "neighbouring_reverse_edge": "C2D2",
+      "nearest_signal_id": "C2",
+      "nearest_signal_distance_m": 150.21,
+      "end_clearance_m": 136.4,
+      "parking_start_pos_m": 124.4,
+      "parking_end_pos_m": 136.4,
+      "demand_road_length_share": 0.58333,
+      "assigned_demand_edges": 28,
+      "weighted_mean_outbound_s": 70.7,
+      "weighted_p90_outbound_s": 100.31
+    }
+  ]
+}

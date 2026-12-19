@@ -1,0 +1,101 @@
+{
+  "network": "ing",
+  "seed": 8793,
+  "mission_seed": 8793,
+  "seconds": 3600,
+  "clock_start": 57600,
+  "profile": "ingolstadt21",
+  "netfile": "ingolstadt21.net.xml",
+  "sumocfg": "ingolstadt21.sumocfg",
+  "native_inputs": {
+    "e1.add.xml": "162386d6cba4fc905df0ebfc1025051f924741784e48f7256bbfa708ab9e93da",
+    "e2.add.xml": "5527f6dbea616adfa6f1ec14e1fd605d3f205833dc8265d7d2ef468a3824d81e",
+    "ingolstadt21.net.xml": "94afca1b0091bc24edebcbde78b6fd2a04b6c2ae28d66f5c7457cf1d3f251e2e",
+    "ingolstadt21.rou.xml": "3123d5dd37b9ac5cd0ef660b65aec394e6b0c73e65f67117e0895d3b2464b812",
+    "ingolstadt21.sumocfg": "0b66689a57787f82d82b70ede01de474feb431c484a4353dd3474a7fd349e89c",
+    "LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  "mission_demand_sha256": "bf2d9762a56d22b6dd04e812749595d0c17ff219fe935ff3adce317c568639d6",
+  "missions": [
+    {
+      "id": "emv0",
+      "release": 389,
+      "grade": "H",
+      "roundtrip": false,
+      "home": "-25187892",
+      "home_lane": 1,
+      "home_pos": 56.345,
+      "scene": "-233675413#1",
+      "scene_lane": 1,
+      "scene_pos": 79.925
+    },
+    {
+      "id": "emv1",
+      "release": 777,
+      "grade": "L",
+      "roundtrip": true,
+      "home": "-25187892",
+      "home_lane": 1,
+      "home_pos": 56.345,
+      "scene": "-24634510#15",
+      "scene_lane": 1,
+      "scene_pos": 137.305
+    },
+    {
+      "id": "emv2",
+      "release": 1136,
+      "grade": "H",
+      "roundtrip": true,
+      "home": "-25187892",
+      "home_lane": 1,
+      "home_pos": 56.345,
+      "scene": "-28111977#2",
+      "scene_lane": 1,
+      "scene_pos": 54.42
+    },
+    {
+      "id": "emv3",
+      "release": 1543,
+      "grade": "L",
+      "roundtrip": false,
+      "home": "-25187892",
+      "home_lane": 1,
+      "home_pos": 56.345,
+      "scene": "25209894#0",
+      "scene_lane": 1,
+      "scene_pos": 32.465
+    },
+    {
+      "id": "emv4",
+      "release": 1928,
+      "grade": "H",
+      "roundtrip": false,
+      "home": "-25187892",
+      "home_lane": 1,
+      "home_pos": 56.345,
+      "scene": "25145012#6",
+      "scene_lane": 1,
+      "scene_pos": 37.455
+    },
+    {
+      "id": "emv5",
+      "release": 2288,
+      "grade": "L",
+      "roundtrip": true,
+      "home": "-201201945#2",
+      "home_lane": 1,
+      "home_pos": 54.345,
+      "scene": "-201950263#6",
+      "scene_lane": 1,
+      "scene_pos": 154.335
+    }
+  ],
+  "free_flow_s": {
+    "emv0": 67.37091706467,
+    "emv1": 317.59560366654296,
+    "emv2": 128.9910145197506,
+    "emv3": 53.82071700706819,
+    "emv4": 69.61340968238196,
+    "emv5": 215.7977157671948
+  }
+}

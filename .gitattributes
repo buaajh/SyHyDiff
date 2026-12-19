@@ -1,0 +1,4 @@
+* text=auto eol=lf
+/scenarios/** -text
+/scenarios/README.md text eol=lf
+/weights/*.pt binary

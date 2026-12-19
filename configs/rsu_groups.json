@@ -1,0 +1,18 @@
+{
+  "groups": [
+    {
+      "group_id": "ing_shared_rsu_1",
+      "tls_ids": [
+        "30503246",
+        "30624898"
+      ]
+    },
+    {
+      "group_id": "ing_shared_rsu_2",
+      "tls_ids": [
+        "243641585",
+        "gneJ257"
+      ]
+    }
+  ]
+}

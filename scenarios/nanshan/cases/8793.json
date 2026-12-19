@@ -1,0 +1,106 @@
+{
+  "network": "nanshan",
+  "seed": 8793,
+  "mission_seed": 8793,
+  "seconds": 3600,
+  "clock_start": 0,
+  "profile": "nanshan55",
+  "netfile": "osm.net.xml",
+  "sumocfg": "osm.sumocfg",
+  "native_inputs": {
+    "e1detectors.add.xml": "478ea2268c4c6472c4a9f34243e4331d267f0b0840d876a4ab8551216d2706f8",
+    "e2detectors.add.xml": "de5fc738342b55a8d025ed08348ddc36523b8ddf54718b04859d9d9af51ba24e",
+    "osm.bus.trips.xml": "e081b94dca844aaf5ecd099d553a543a12e55728b7a142d7cdb60e15f298c1a0",
+    "osm.net.xml": "eb03dc72bdf32348f21bc9505786d132b196d7b7ed350b86f04ecb4acd86dfcd",
+    "osm.passenger.trips.xml": "19f8a266ce02a12ca15d7b4e7b4a7d3278f0b0159019471cfbc109e65e2ba04a",
+    "osm.poly.xml": "2549a34d221298b7ca2d4cbc4054d83a5b83a4064600241aa631035e943e0ca0",
+    "osm.sumocfg": "81967c563ca4cc38bd0225328690477116653cabaf8db41eb14b3f278f47046e",
+    "osm.truck.trips.xml": "04b371b547cb787cef9b349b817624269da1cf64a4ba7b12408ee0cf9dd3f655",
+    "osm.view.xml": "de3ae8e8769b9177bbd3be7f10076e322767b6b98450b60388723c3fd59fb459",
+    "osm_pt.rou.xml": "29e450d9af0551d19d5a76d81145a8adcf4b675fb3160b7b1978bd32af609c17",
+    "osm_stops.add.xml": "3939b697b3efd56a38e5edc144084af76356f72571a6056a07ffcd18fc94f309"
+  },
+  "mission_demand_sha256": "9e53cdcfee566260b38d13378b4af5d099b385a08b745a4fa2a67e7e1a1b7900",
+  "missions": [
+    {
+      "id": "emv0",
+      "release": 389,
+      "grade": "H",
+      "roundtrip": false,
+      "home": "203270129#4",
+      "home_lane": 0,
+      "home_pos": 94.53,
+      "scene": "-69347868#1",
+      "scene_lane": 0,
+      "scene_pos": 241.585
+    },
+    {
+      "id": "emv1",
+      "release": 777,
+      "grade": "L",
+      "roundtrip": true,
+      "home": "203270129#4",
+      "home_lane": 0,
+      "home_pos": 94.53,
+      "scene": "1031889491#2",
+      "scene_lane": 0,
+      "scene_pos": 141.535
+    },
+    {
+      "id": "emv2",
+      "release": 1136,
+      "grade": "H",
+      "roundtrip": true,
+      "home": "203270129#4",
+      "home_lane": 0,
+      "home_pos": 94.53,
+      "scene": "165265404#4",
+      "scene_lane": 0,
+      "scene_pos": 152.645
+    },
+    {
+      "id": "emv3",
+      "release": 1543,
+      "grade": "L",
+      "roundtrip": false,
+      "home": "27104897#1",
+      "home_lane": 0,
+      "home_pos": 88.915,
+      "scene": "69347634#10",
+      "scene_lane": 0,
+      "scene_pos": 169.585
+    },
+    {
+      "id": "emv4",
+      "release": 1928,
+      "grade": "H",
+      "roundtrip": false,
+      "home": "-239379584#0",
+      "home_lane": 0,
+      "home_pos": 212.935,
+      "scene": "674827527#2",
+      "scene_lane": 0,
+      "scene_pos": 32.495
+    },
+    {
+      "id": "emv5",
+      "release": 2288,
+      "grade": "L",
+      "roundtrip": true,
+      "home": "-208128048#9",
+      "home_lane": 0,
+      "home_pos": 176.36,
+      "scene": "-489105647#4",
+      "scene_lane": 0,
+      "scene_pos": 100.205
+    }
+  ],
+  "free_flow_s": {
+    "emv0": 83.59087149728147,
+    "emv1": 438.1188388761422,
+    "emv2": 180.9800119802678,
+    "emv3": 61.88449857925802,
+    "emv4": 150.73925152539223,
+    "emv5": 315.32862238298895
+  }
+}

@@ -1,0 +1,3 @@
+# SUMO and TraCI come from the same SUMO installation. See README.md.
+torch>=2.4,<3
+numpy>=1.26,<3
